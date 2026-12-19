@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>{{ app_name }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>{{ app_name }} <small>({{ env }})</small></h1>
+    <div class="row">
+      <input id="text" placeholder="Tulis catatan...">
+      <button id="add">Tambah</button>
+    </div>
+    <ul id="list"></ul>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
